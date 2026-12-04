@@ -1,6 +1,6 @@
 namespace: lagoon
 name: api
-version: 3.0.0
+version: 3.0.0-alpha
 readme: README.md
 
 authors:
